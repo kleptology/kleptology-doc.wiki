@@ -18,7 +18,7 @@ The aim is to have gameplay cycles that span different time scales, from real-ti
 
 ## User Guide ##
 
-Kleptology User Guide
+[[Kleptology User Guide|User-Guide-Home]]
 
 ## Contact ##
 
