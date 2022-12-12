@@ -17,3 +17,7 @@ There are a number of systems to manage in order to accomplish your goals.
 * [[Power Array|Power-Array]]
 * [[Factory|Factory]]
 * [[Expeditions|Expeditions]]
+
+## Skills
+
+[[Skills|Skills]]
