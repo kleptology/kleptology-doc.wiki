@@ -12,7 +12,7 @@ You are the **gremlin**, a scavenging trickster whose treasure vault has just em
 
 Kleptology takes inspiration from incremental games in how the player interacts with the interface, and the idea that you can leave the game and progress while you are away.
 
-The goals of the player in terms of gameplay are more akin to a factory management game.
+The goals of the player in terms of gameplay are more akin to a **factory management game** with **rouge-like** elements.
 
 The aim is to have gameplay cycles that span different time scales, from real-time to longer periods, any of which the player can participate in when they can. 
 
