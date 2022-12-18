@@ -1,0 +1,1 @@
+The factory contains machines that automate mining, smelting, refining, and other manufacturing tasks.
