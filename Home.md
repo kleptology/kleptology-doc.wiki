@@ -1,6 +1,7 @@
 # Welcome to the Kleptology wiki! #
 
 ## The Game ##
+![GremDance1](https://user-images.githubusercontent.com/120336261/208271159-77f44f8e-960e-45a8-a81b-494111f4dd6f.gif)
 
 **Kleptology** is a web-based browser game. 
 
