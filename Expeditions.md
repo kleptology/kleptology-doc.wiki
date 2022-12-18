@@ -1,0 +1,1 @@
+Expeditions are a series of encounters to overcome in order to acquire the treasure at the end.
